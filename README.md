@@ -2,7 +2,7 @@
 ## RAG + QLoRA + FlashAttention-2 + KV Cache
 
 > **Declaração obrigatória:** Partes deste laboratório foram geradas/complementadas
-> com IA, revisadas e validadas por **[Seu Nome]**
+> com IA, revisadas e validadas por **[Enzo Dantas]**
 
 ---
 
