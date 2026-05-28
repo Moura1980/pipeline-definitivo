@@ -1,0 +1,16 @@
+{
+  "vram_modelo_carregado_mb": 735.7,
+  "tokens_contexto": 1500,
+  "sem_cache": {
+    "modo": "SEM cache",
+    "tempo_s": 32.92,
+    "vram_pico_mb": 1239.7,
+    "tokens_por_segundo": 3.04
+  },
+  "com_cache_flash": {
+    "modo": "COM KV Cache",
+    "tempo_s": 8.46,
+    "vram_pico_mb": 1058.4,
+    "tokens_por_segundo": 11.82
+  }
+}
